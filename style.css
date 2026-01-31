@@ -1,0 +1,279 @@
+body {
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+}
+
+.fw-black { font-weight: 900; }
+
+/* Glowing background behind phone */
+.glow-effect {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    height: 80%;
+    background: radial-gradient(circle, rgba(255,0,128,0.4) 0%, rgba(0,0,0,0) 70%);
+    z-index: -1;
+}
+
+.phone-mockup {
+    max-height: 550px;
+    filter: drop-shadow(0 0 20px rgba(0,0,0,0.5));
+}
+
+/* Pink outlined text style for the header */
+.pink-border-text {
+    color: #ff007f;
+    -webkit-text-stroke: 1px #ff007f;
+    /* If you want the filled look from Figma: */
+    background: none; 
+    font-weight: 900;
+}
+
+.pink-text {
+    color: #ff007f;
+}
+
+.nav-link {
+    color: #fff !important;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #ff007f !important;
+}
+
+/* Stats Border Styling */
+.stats-section .container {
+    border-color: #333 !important;
+}
+/* Container for all cards to give them a unified background look if desired */
+.feature-card-container {
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 20px;
+    padding: 20px 0;
+}
+
+.feature-card {
+    background: transparent;
+    border: none;
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Icon Box Styling */
+.icon-box {
+    width: 60px;
+    height: 60px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ff007f; /* Matching the pink theme */
+    font-size: 1.5rem;
+}
+
+/* For the specific icons in the image */
+.bi-lock-fill { color: #f0ad4e; } /* Orange/Yellow */
+.bi-gender-ambiguous { color: #a29bfe; } /* Purple */
+.bi-heart-fill { color: #ff007f; } /* Pink */
+.bi-globe { color: #55efc4; } /* Green/Teal */
+
+.feature-card h4 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+}
+/* Styling for the Feature Rows */
+.feature-row {
+    background: rgba(255, 255, 255, 0.02); /* Very subtle dark container background */
+    border-radius: 24px;
+    padding: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.img-container img {
+    width: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.img-container:hover img {
+    transform: scale(1.02);
+}
+
+/* Custom Badge Styling for Row 3 */
+.badge.rounded-pill {
+    padding: 0.5rem 1rem;
+    font-weight: 400;
+    font-size: 0.8rem;
+    background: transparent;
+}
+
+h3 {
+    font-size: 1.75rem;
+    margin-bottom: 1.2rem;
+}
+
+/* Adjustments for Mobile */
+@media (max-width: 768px) {
+    .feature-row {
+        padding: 20px;
+        text-align: center;
+    }
+    
+    .feature-row .d-flex {
+        justify-content: center;
+    }
+}
+/* Testimonial Styling */
+.testimonial-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    position: relative;
+}
+
+.quote-icon {
+    font-size: 3rem;
+    color: #ff007f;
+    line-height: 1;
+    font-family: serif;
+}
+
+.stars {
+    letter-spacing: 2px;
+}
+
+/* Footer Styling */
+footer h2 {
+    letter-spacing: 2px;
+}
+
+.footer-links a:hover {
+    color: #ff007f !important;
+}
+
+/* Smooth Scrolling for the whole page */
+html {
+    scroll-behavior: smooth;
+}
+/* Contact Card Glassmorphism */
+.contact-card {
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 40px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Custom Input Styling */
+.custom-input {
+    background: rgba(255, 255, 255, 0.05) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    color: white !important;
+    border-radius: 12px;
+    padding: 12px 20px;
+}
+
+.custom-input:focus {
+    background: rgba(255, 255, 255, 0.08) !important;
+    border-color: #ff007f !important;
+    box-shadow: 0 0 10px rgba(255, 0, 127, 0.2);
+}
+
+.custom-input::placeholder {
+    color: rgba(255, 255, 255, 0.3);
+}
+
+/* Gradient Submit Button */
+.btn-submit {
+    background: linear-gradient(90deg, #ff007f 0%, #b000ff 100%);
+    border: none;
+    color: white;
+    border-radius: 30px;
+    transition: opacity 0.3s ease;
+}
+
+.btn-submit:hover {
+    opacity: 0.9;
+    color: white;
+}
+
+.contact-phones {
+    transform: rotate(-10deg);
+    filter: drop-shadow(0 20px 30px rgba(0,0,0,0.5));
+}
+.profile-img {
+    width: 100px; /* Set a fixed width */
+    height: 100px; /* Set the same fixed height */
+    border-radius: 50%; /* This creates the circle effect */
+    object-fit: cover; /* Ensures the image isn't stretched */
+    border: 2px solid #ff007f; /* Optional: adds a pink border matching the theme */
+}
+
+
+/* Section Background & Title */
+.features-section {
+    background-color: #000; /* Dark background */
+    color: #fff;
+}
+
+.section-title {
+    font-weight: 800;
+    font-size: 2.5rem;
+}
+
+.pink-text {
+    color: #ff007f;
+}
+
+/* Feature Box Styling */
+.feature-box {
+    background: rgba(255, 255, 255, 0.05); /* Figma jaisa light transparent background */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 40px 20px;
+    height: 100%;
+    transition: transform 0.3s ease;
+}
+
+.feature-box:hover {
+    transform: translateY(-10px);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.feature-box h4 {
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.feature-box p {
+    color: #a0a0a0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* Icon Containers */
+.icon-container {
+    width: 60px;
+    height: 60px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px auto;
+    font-size: 1.5rem;
+    color: #fff;
+}
+
+/* Figma Colors for Icons */
+.orange-bg { background-color: #f39c12; }
+.purple-bg { background-color: #9b59b6; }
+.pink-bg   { background-color: #ff007f; }
+.green-bg  { background-color: #2ecc71; }
+
